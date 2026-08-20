@@ -1,0 +1,27 @@
+{
+  "name": "gvc-engineering",
+  "version": "1.0.0",
+  "description": "Grand Vertex Center Engineering Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "author": "Grand Vertex Center",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^43.4.1",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.grandvertexcenter.engineering",
+    "productName": "GVC Engineering",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
